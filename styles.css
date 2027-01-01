@@ -238,3 +238,12 @@ color: #1F2937;
     justify-content: center;
 }
 
+footer {
+    background-color: #1F2937;
+    color: #E5E7EB;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 28px 24px;
+    font-size: 16px;
+}

@@ -187,3 +187,54 @@ color: #1F2937;
     font-weight: 300;
     color: #1F2937;
 }
+
+.cta-banner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 32px;
+    width: 100%;
+    max-width: 960px;
+    padding: 40px 64px;
+    background-color: #3882F6;
+    border-radius: 8px;
+    color: #F9FAF8;
+}
+
+.cta-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.cta-text h4 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.cta-text p {
+    font-size: 16px;
+    color: #E5E7EB;
+}
+
+.cta-btn {
+    background-color: transparent;
+    color: #F9FAF8;
+    border: 2px solid #F9FAF8;
+    border-radius: 6px;
+    padding: 8px 24px;
+    font-size: 16px;
+    font-weight: 700;
+    white-space: nowrap;
+    cursor: pointer;
+}
+*, *::before, *::after {
+    box-sizing: border-box;
+}
+
+.cta-section {
+    padding: 64px 24px;
+    display: flex;
+    justify-content: center;
+}
+
